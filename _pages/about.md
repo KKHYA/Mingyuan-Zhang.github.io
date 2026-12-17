@@ -25,6 +25,7 @@ News
 ======
 <div style="max-height: 180px; overflow-y: auto; padding: 0;">
 <table style="width:100%; border-collapse:collapse; border:none;">
+  <tr><td style="white-space:nowrap; padding:3px 12px 3px 0; border:none; font-weight:600;">12/2026</td><td style="padding:3px 0; border:none;">Our paper <em>Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models</em> has been accepted to <strong>ICLR 2027</strong>. 🚀</td></tr>
   <tr><td style="white-space:nowrap; padding:3px 12px 3px 0; border:none; font-weight:600;">09/2026</td><td style="padding:3px 0; border:none;">Our paper <em>GlanceWAM: Sparse Test-Time Imagination for World-Action Models</em> has been accepted and the Best Award Honorable Mention to <strong>IROS 2026 RoBoWoMo Workshop</strong>. 🚀</td></tr>
   <tr><td style="white-space:nowrap; padding:3px 12px 3px 0; border:none; font-weight:600;">08/2026</td><td style="padding:3px 0; border:none;">Our paper <em>Random Sparse Networks Training with Sharpness-Aware Regularization</em> has been accepted to <strong>TPAMI</strong>. 🚀</td></tr>
   <tr><td style="white-space:nowrap; padding:3px 12px 3px 0; border:none; font-weight:600;">05/2026</td><td style="padding:3px 0; border:none;">Started research internship at <strong>Amazon IRG</strong>.</td></tr>
@@ -70,7 +71,7 @@ Selected Publications
   <td style="vertical-align: top; border: none;">
     <strong>Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models</strong><br>
     <strong>Mingyuan Zhang</strong>, Yue Bai, Yifan Wang, Yiyang Huang, and Yun Fu<br>
-    Preprint, 2025<br>
+    ICLR, 2027<br>
     <a href="https://arxiv.org/abs/2512.23073" style="display:inline-block; margin-top:4px; padding:2px 8px; background:#111; color:#fff; text-decoration:none; border-radius:3px; font-size:0.85em;">Paper</a>
   </td>
 </tr>
